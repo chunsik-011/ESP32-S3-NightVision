@@ -14,6 +14,8 @@
 
 화면의 청백색은 소프트웨어로 변형한 색입니다.
 
+현재 펌웨어 기준으로 59-61fps 15-17ms의 성능이 확인되었습니다.
+
 ## 다운로드
 
 [앱 0.3.3과 펌웨어 0.3.0 내려받기 (ZIP)](https://raw.githubusercontent.com/chunsik-011/ESP32-S3-NightVision/main/bin/DeviceManager-0.3.3_ESP32-0.3.0.zip)
